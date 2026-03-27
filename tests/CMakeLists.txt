@@ -16,7 +16,13 @@ FetchContent_MakeAvailable(googletest)
 # ── Test executable ───────────────────────────────────────────────────────────
 add_executable(NamToTonexTests
     NamProcessorTest.cpp
+    # Compile the units under test directly into the test binary
+    ${CMAKE_SOURCE_DIR}/src/NamProcessor.cpp
+    ${CMAKE_SOURCE_DIR}/src/AudioEngine.cpp
 )
+
+# Generate the per-target JuceHeader.h so <JuceHeader.h> resolves for this target
+juce_generate_juce_header(NamToTonexTests)
 
 target_include_directories(NamToTonexTests
     PRIVATE

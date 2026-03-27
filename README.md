@@ -1,5 +1,8 @@
 # NAM to ToneX Converter
 
+> **Conversion direction:** `.nam` → ToneX preset.
+> The repository is named `tonex-to-nam` after the project it was seeded from; the application itself converts **NAM models into ToneX presets**.
+
 A cross-platform C++ desktop application that loads a **Neural Amp Modeler (.nam)** file, plays audio through the model, and automates the **IK Multimedia ToneX** standalone application to capture and train a ToneX preset — all without any manual steps.
 
 ---
