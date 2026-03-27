@@ -3,9 +3,9 @@
 
 AudioEngine::AudioEngine()
 {
-    // Initialise with default devices; 0 input / 0 output channels at this
-    // stage – the MainComponent owns the actual audio callbacks through
-    // juce::AudioAppComponent.
+    // Initialise with 2 input / 2 output channels using the default devices.
+    // The MainComponent owns the primary audio callbacks through
+    // juce::AudioAppComponent and shares the same device manager.
     deviceManager.initialiseWithDefaultDevices(2, 2);
 }
 

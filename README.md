@@ -59,7 +59,7 @@ The project is built on four pillars:
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/your-org/tonex-to-nam.git
+git clone https://github.com/johnborillo/tonex-to-nam.git
 cd tonex-to-nam
 
 # 2. Configure (Release build)
